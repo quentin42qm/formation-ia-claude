@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.anthropic.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1f2a44">
+<meta name="description" content="Formation IA interactive avec Claude : des bases aux agents, skills, MCP et API.">
+<title>Formation IA avec Claude</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="Accueil">
+    <img src="./icons/icon.svg" alt="" width="28" height="28">
+    <span>Formation IA</span>
+  </a>
+  <div class="topbar-right">
+    <span id="net" class="net" role="status" aria-live="polite"></span>
+    <a class="icon-btn" href="#/progres" aria-label="Progression" title="Progression">🏆</a>
+    <a class="icon-btn" href="#/reglages" aria-label="Réglages" title="Réglages">⚙️</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="card">Cette application a besoin de JavaScript.</p></noscript>
+</main>
+
+<nav class="tabbar" aria-label="Navigation principale">
+  <a href="#/" data-tab="home"><span aria-hidden="true">🏠</span>Accueil</a>
+  <a href="#/parcours" data-tab="parcours"><span aria-hidden="true">📚</span>Parcours</a>
+  <a href="#/labo" data-tab="labo"><span aria-hidden="true">🧪</span>Labo</a>
+  <a href="#/revisions" data-tab="revisions"><span aria-hidden="true">🔁</span>Révisions</a>
+  <a href="#/memo" data-tab="memo"><span aria-hidden="true">📖</span>Mémo</a>
+</nav>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="./js/content.js"></script>
+<script src="./js/store.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
